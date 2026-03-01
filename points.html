@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IPLStats - Points Table</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="brand"><span class="logo">🏏</span><span class="sitename">IPLStats</span></div>
+      <button class="nav-toggle" aria-label="toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="teams.html">Teams</a></li>
+        <li><a href="players.html">Players</a></li>
+        <li><a href="matches.html">Matches</a></li>
+        <li><a href="points.html">Points Table</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Points Table</h1>
+    <div class="controls">
+      <button id="sortPoints">Sort by Points (desc)</button>
+    </div>
+
+    <table id="pointsTable" class="points-table">
+      <thead>
+        <tr>
+          <th>Team</th><th>Matches</th><th>Wins</th><th>Losses</th><th>Points</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 IPLStats</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IPLStats - Home</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="brand">
+        <span class="logo">🏏</span>
+        <span class="sitename">IPLStats</span>
+      </div>
+      <button class="nav-toggle" aria-label="toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="teams.html">Teams</a></li>
+        <li><a href="players.html">Players</a></li>
+        <li><a href="matches.html">Matches</a></li>
+        <li><a href="points.html">Points Table</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <h1>Welcome to IPLStats</h1>
+      <p>Your frontend hub to browse teams, players, matches and points table.</p>
+    </section>
+
+    <section class="highlights">
+      <h2>Featured Teams</h2>
+      <div id="homeFeatured" class="card-grid"></div>
+    </section>
+
+    <section class="news">
+      <h2>Upcoming Matches</h2>
+      <div id="homeMatches" class="list"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>Official site: <a href="#">ipl.org</a> • © 2026 IPLStats</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
